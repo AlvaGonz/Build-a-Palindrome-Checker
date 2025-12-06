@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Checker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Is it a Palindrome?</h1>
+        
+        <!-- Reference words slider -->
+        <div class="slider-container" role="region" aria-label="Example palindromes reference slider">
+            <div class="slider-track" id="slider-track" role="list" aria-live="polite">
+                <!-- Words will be dynamically added here -->
+            </div>
+        </div>
+
+        <div class="input-container">
+            <label for="text-input">Enter in text to check for a palindrome:</label>
+            <input id="text-input" type="text" placeholder="Enter text here..." aria-label="Text input for palindrome checking" aria-required="true">
+            <button id="check-btn" type="button" aria-label="Check if the entered text is a palindrome">Check</button>
+        </div>
+        <div id="result" role="status" aria-live="polite" aria-atomic="true"></div>
+        <div class="info">
+            <p>💡 A palindrome is a word or sentence that's spelled the same way both forward and backward, ignoring punctuation, case, and spacing.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
